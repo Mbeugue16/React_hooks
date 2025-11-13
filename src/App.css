@@ -1,0 +1,45 @@
+.App {
+  text-align: center;
+  background-color: #0d1b2a;
+  color: white;
+  min-height: 100vh;
+  padding: 20px;
+  font-family: "Poppins", sans-serif;
+}
+
+.movie-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.movie-card {
+  background: #1b263b;
+  border-radius: 10px;
+  width: 250px;
+  padding: 10px;
+  box-shadow: 0 4px 8px rgba(255, 255, 255, 0.1);
+}
+
+.movie-card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.add-movie input,
+.filter input {
+  margin: 5px;
+  padding: 8px;
+  border-radius: 8px;
+  border: none;
+}
+
+button {
+  padding: 8px 15px;
+  background: #1b9aaa;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
